@@ -1,0 +1,29 @@
+{
+  "name": "remri-server",
+  "version": "0.1.0",
+  "description": "Backend API for Remri, a medication management and reminder application.",
+  "homepage": "https://github.com/sohaimy-ly/remri#readme",
+  "bugs": {
+    "url": "https://github.com/sohaimy-ly/remri/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sohaimy-ly/remri.git"
+  },
+  "license": "UNLICENSED",
+  "author": "Sohaimy Ly",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}
