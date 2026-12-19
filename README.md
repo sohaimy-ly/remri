@@ -22,6 +22,10 @@ through medication tracking, reminders and supply management.
 ### Medication Tracking
 - Mark scheduled doses as taken.
 
+### User Authentication
+- Register and log into a personal account.
+- Securely access personal medication records.
+
 ## Future Features
 
 ### Version 2
@@ -36,11 +40,84 @@ through medication tracking, reminders and supply management.
   marked as taken, with appropriate consent.
 - Scan prescriptions to automatically populate medication
   details for the user to review and confirm.
+- Support offline data access and synchronisation.
 
 ## Technology Stack
 
-To be determined.
+### Frontend
+- React Native
+- Expo
+- TypeScript
+- Expo Notifications
+
+### Backend
+- Node.js
+- Express.js
+- TypeScript
+
+### Database
+- PostgreSQL
+- Knex.js
+- node-postgres (pg)
+
+### Authentication
+- Supabase Auth
+
+### Version Control
+- Git
+- GitHub
+
+## Project Architecture
+
+MediMinder follows a full stack architecture with a separate
+mobile frontend and backend API, maintained within a single
+repository.
+
+The frontend communicates with the Express backend through
+a REST API. Medication records are stored in PostgreSQL,
+with Knex used to manage database queries and migrations.
+
+Supabase Auth handles user authentication, while the backend
+enforces access to individual user records.
+
+Medication notifications are scheduled locally on the user's
+device to support reminders without an internet connection.
+
+## Project Structure
+
+mediminder/
+├── client/       # React Native mobile application
+├── server/       # Express backend API
+├── .gitignore
+└── README.md
+
+## Development Roadmap
+
+- [x] Define project requirements
+- [x] Define MVP features
+- [x] Initialise Git repository
+- [x] Select technology stack
+- [x] Set up project structure
+- [ ] Configure backend environment
+- [ ] Design database schema
+- [ ] Implement database migrations
+- [ ] Develop medication API
+- [ ] Configure React Native application
+- [ ] Develop user interface
+- [ ] Integrate authentication
+- [ ] Implement medication reminders
+- [ ] Implement medication tracking
+- [ ] Testing and debugging
+- [ ] Security and privacy review
+- [ ] Deployment
 
 ## Project Status
 
 Currently in early development.
+
+## About This Project
+
+MediMinder is a personal software development project focused
+on solving an everyday problem while strengthening my skills
+in full stack development, mobile application development,
+database design and backend engineering.
