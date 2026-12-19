@@ -1,8 +1,8 @@
-# MediMinder
+# Remri
 
 ## Overview
 
-MediMinder is an application designed to help users who struggle
+Remri is an application designed to help users who struggle
 to remember to take their medications or keep track of them.
 The application aims to simplify everyday medication management
 through medication tracking, reminders and supply management.
@@ -69,7 +69,7 @@ through medication tracking, reminders and supply management.
 
 ## Project Architecture
 
-MediMinder follows a full stack architecture with a separate
+Remri follows a full stack architecture with a separate
 mobile frontend and backend API, maintained within a single
 repository.
 
@@ -86,7 +86,7 @@ device to support reminders without an internet connection.
 ## Project Structure
 
 ```text
-mediminder/
+remri/
 ├── client/       # React Native mobile application
 ├── server/       # Express backend API
 ├── .gitignore
@@ -119,7 +119,7 @@ Currently in early development.
 
 ## About This Project
 
-MediMinder is a personal software development project focused
+Remri is a personal software development project focused
 on solving an everyday problem while strengthening my skills
 in full stack development, mobile application development,
 database design and backend engineering.
