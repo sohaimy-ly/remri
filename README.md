@@ -57,7 +57,7 @@ through medication tracking, reminders and supply management.
 
 ### Database
 - PostgreSQL
-- Knex.js
+- SQL
 - node-postgres (pg)
 
 ### Authentication
@@ -74,14 +74,21 @@ mobile frontend and backend API, maintained within a single
 repository.
 
 The frontend communicates with the Express backend through
-a REST API. Medication records are stored in PostgreSQL,
-with Knex used to manage database queries and migrations.
+a REST API. Medication records will be stored in PostgreSQL,
+with node-postgres used to establish database connections
+and execute SQL queries.
 
-Supabase Auth handles user authentication, while the backend
-enforces access to individual user records.
+Database queries and schema definitions will be written
+directly in SQL without the use of an ORM or query builder.
+Parameterised queries will be used to help prevent SQL
+injection.
 
-Medication notifications are scheduled locally on the user's
-device to support reminders without an internet connection.
+Supabase Auth will handle user authentication, while the
+backend will enforce access to individual user records.
+
+Medication notifications will be scheduled locally on the
+user's device to support reminders without an internet
+connection.
 
 ## Project Structure
 
@@ -101,8 +108,10 @@ remri/
 - [x] Select technology stack
 - [x] Set up project structure
 - [ ] Configure backend environment
+- [ ] Configure PostgreSQL database connection
 - [ ] Design database schema
-- [ ] Implement database migrations
+- [ ] Write SQL migration scripts
+- [ ] Implement database queries
 - [ ] Develop medication API
 - [ ] Configure React Native application
 - [ ] Develop user interface
@@ -123,3 +132,8 @@ Remri is a personal software development project focused
 on solving an everyday problem while strengthening my skills
 in full stack development, mobile application development,
 database design and backend engineering.
+
+One of my learning objectives is to develop a stronger
+understanding of relational databases and SQL by writing
+database queries directly rather than relying on an ORM
+or query builder.
