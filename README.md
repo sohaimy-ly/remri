@@ -85,11 +85,13 @@ device to support reminders without an internet connection.
 
 ## Project Structure
 
+```text
 mediminder/
 ├── client/       # React Native mobile application
 ├── server/       # Express backend API
 ├── .gitignore
 └── README.md
+```
 
 ## Development Roadmap
 
